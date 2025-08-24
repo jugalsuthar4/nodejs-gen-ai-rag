@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc1",
+    "title": "Sleep Hygiene",
+    "text": "Maintain a consistent bedtime and wake time, avoid caffeine after mid-afternoon, reduce screen use 60 minutes before bed, and create a calming wind-down routine."
+  },
+  {
+    "id": "doc2",
+    "title": "Gut Health Basics",
+    "text": "A diet rich in fiber, fruits, and fermented foods can improve digestion. Stay hydrated and track foods that cause bloating or discomfort."
+  },
+  {
+    "id": "doc3",
+    "title": "Hormonal Balance",
+    "text": "Hormonal health can be influenced by stress, nutrition, and sleep. Tracking cycles and symptoms helps identify irregularities like PCOS or thyroid issues."
+  },
+  {
+    "id": "doc4",
+    "title": "Mental Wellbeing",
+    "text": "Mindfulness, journaling, and breathing exercises can help reduce anxiety and improve mood. Persistent depression symptoms should be discussed with a clinician."
+  },
+  {
+    "id": "doc5",
+    "title": "Stress Management",
+    "text": "Chronic stress impacts sleep, digestion, and hormones. Short walks, deep breathing, and relaxation techniques can lower stress hormones."
+  },
+  {
+    "id": "doc6",
+    "title": "Movement & Exercise",
+    "text": "Moderate daily activity like walking, yoga, or strength training improves energy, mood, and circulation. Avoid over-exercising if fatigued."
+  }
+]

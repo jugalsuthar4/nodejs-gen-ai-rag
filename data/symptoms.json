@@ -1,0 +1,23 @@
+[
+  {
+    "userId": "u1",
+    "status": "confirmed",
+    "symptoms": [
+      { "name": "Early waking", "category": "Sleep", "value": 3 },
+      { "name": "Irregular periods", "category": "Hormonal & Reproductive", "value": 4 },
+      { "name": "Bloating", "category": "Gastrointestinal", "value": 2 },
+      { "name": "Anxiety", "category": "Mental & Emotional", "value": 3 }
+    ]
+  },
+  {
+    "userId": "u2",
+    "status": "confirmed",
+    "symptoms": [
+      { "name": "Fatigue", "category": "Physical", "value": 2 },
+      { "name": "Back pain", "category": "Pain", "value": 3 },
+      { "name": "Low mood", "category": "Mental & Emotional", "value": 4 },
+      { "name": "Difficulty falling asleep", "category": "Sleep", "value": 2 },
+      { "name": "Heavy bleeding", "category": "Hormonal & Reproductive", "value": 5 }
+    ]
+  }
+]
